@@ -7,6 +7,7 @@
 <title>الأستاذ أمير شمران | مدرس مادة الأحياء</title>
 <meta name="description" content="الأستاذ أمير شمران، مدرس مادة الأحياء: دروس خصوصية، دورات مكثفة ومراجعات للامتحانات الوزارية. احجز مقعدك عبر واتساب.">
 <meta property="og:title" content="الأستاذ أمير شمران | مدرس مادة الأحياء">
+<meta property="og:image" content="photo.jpg">
 <meta property="og:description" content="دروس خصوصية، دورات مكثفة ومراجعات للامتحانات الوزارية في مادة الأحياء.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -49,24 +50,20 @@ nav a:hover{background:var(--mint);color:var(--g2)}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
 .hero .btn.gh{color:#fff;border-color:rgba(255,255,255,.35)}
 .hero .btn.gh:hover{background:rgba(255,255,255,.1)}
-.art{position:relative;aspect-ratio:1;max-width:340px;justify-self:center;width:100%}
-.art .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(127,224,168,.35);animation:spin 40s linear infinite}
-.art .core{position:absolute;inset:14%;border-radius:50%;background:rgba(255,255,255,.07);display:grid;place-items:center}
-.art .core svg{width:62%;height:62%;color:#7fe0a8}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.art .ring{animation:none}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}.art{max-width:200px;grid-row:1}}
+.portrait{position:relative;margin:0;justify-self:center;width:100%;max-width:360px}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;border:2px solid rgba(127,224,168,.45)}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.portrait .badge{position:absolute;bottom:18px;right:-14px;display:flex;align-items:center;gap:8px;background:#fff;color:var(--g2);font-weight:700;font-size:15px;padding:10px 16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.portrait .badge svg{color:var(--g)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:56px}.portrait{max-width:230px;grid-row:1}.portrait .badge{right:-8px}}
 
 section{padding:70px 0}
 .alt{background:#fff;border-block:1px solid var(--line)}
 
-.about{display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center}
-.photo{aspect-ratio:4/5;border-radius:24px;background:var(--mint);border:2px dashed #a8d5bb;display:grid;place-items:center;text-align:center;color:var(--g);font-size:14px;padding:16px}
-.photo svg{width:64px;height:64px;display:block;margin:0 auto 8px}
+.about{max-width:760px}
 .pts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
 .pts li{display:flex;gap:10px;align-items:flex-start}
 .pts li svg{color:var(--g);margin-top:4px}
-@media(max-width:760px){.about{grid-template-columns:1fr}.photo{max-width:220px}}
 
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
@@ -141,14 +138,12 @@ footer{background:var(--g2);color:#cfe6da;text-align:center;padding:28px 20px;fo
           <a class="btn gh" href="#services">تعرّف على الخدمات</a>
         </div>
       </div>
-      <div class="art" aria-hidden="true"><div class="ring"></div><div class="core"><svg><use href="#dna"/></svg></div></div>
+      <figure class="portrait"><img src="photo.jpg" alt="الأستاذ أمير شمران" width="800" height="1200"><span class="badge"><svg class="i"><use href="#dna"/></svg> مدرس الأحياء</span></figure>
     </div>
   </div>
 
   <section id="about">
     <div class="wrap about">
-      <!-- ضع صورة الأستاذ هنا: <img src="photo.jpg" alt="الأستاذ أمير شمران" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px"> -->
-      <div class="photo"><div><svg><use href="#micro"/></svg>مكان صورة الأستاذ</div></div>
       <div>
         <h2>من أنا</h2>
         <p class="lead">أنا أمير شمران، مدرس مادة الأحياء. هدفي أن يفهم الطالب المادة فعلاً، لا أن يحفظها فقط.</p>
