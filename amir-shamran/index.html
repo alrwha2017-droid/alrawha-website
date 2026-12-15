@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f3d2e">
 <title>الأستاذ أمير شمران | مدرس مادة الأحياء</title>
-<meta name="description" content="الأستاذ أمير شمران، مدرس مادة الأحياء: دروس خصوصية، دورات مكثفة ومراجعات للامتحانات الوزارية. احجز مقعدك عبر واتساب.">
+<meta name="description" content="الأستاذ أمير شمران، مدرس مادة الأحياء: درجات الطلاب في الاختبارات اليومية والاختبار النهائي.">
 <meta property="og:title" content="الأستاذ أمير شمران | مدرس مادة الأحياء">
 <meta property="og:image" content="photo.jpg">
-<meta property="og:description" content="دروس خصوصية، دورات مكثفة ومراجعات للامتحانات الوزارية في مادة الأحياء.">
+<meta property="og:description" content="تابع درجاتك في مادة الأحياء برمزك السري.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -93,6 +93,33 @@ textarea{min-height:90px;resize:vertical}
 .contact small{display:block;color:var(--dim)}
 @media(max-width:760px){.book{grid-template-columns:1fr}}
 
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.gwrap{max-width:760px}
+.lk{display:flex;gap:10px;flex-wrap:wrap}
+.lk input{flex:1 1 220px;font:700 22px ui-monospace,Menlo,monospace;letter-spacing:3px;text-align:center;padding:12px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.lk input:focus{border-color:var(--g)}
+.msg{min-height:1.6em;color:#b4412f;font-weight:700;margin:10px 0}
+#result{display:grid;gap:16px}
+.who,.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.who div,.st{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+.who small,.st small{display:block;color:var(--dim);font-size:14px}
+.who b{font-size:19px}
+.st{background:var(--mint);border-color:#c5e6d3}
+.st b{display:block;font-size:30px;color:var(--g2)}
+.st span{color:var(--dim);font-size:14px}
+#result h3{font-size:20px;margin-top:6px}
+.tl{display:grid;gap:10px}
+.ti{display:grid;grid-template-columns:minmax(0,1.2fr) 1fr auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.ti small{display:block;color:var(--dim);font-size:13px}
+.ti .bar{height:10px;background:var(--mint);border-radius:99px;overflow:hidden}
+.ti .bar i{display:block;height:100%;background:var(--g);border-radius:99px}
+.ti .bar i.lo{background:#d9822b}
+.ti .sc{font-weight:700;white-space:nowrap}
+.ltr{direction:ltr;unicode-bidi:isolate}
+#logout{justify-self:start}
+footer a{color:#fff}
+.hidden{display:none!important}
+@media(max-width:560px){.who,.stats{grid-template-columns:1fr}.ti{grid-template-columns:1fr auto}.ti .bar{grid-column:1/-1;grid-row:2}}
 footer{background:var(--g2);color:#cfe6da;text-align:center;padding:28px 20px;font-size:14px}
 .fab{position:fixed;bottom:18px;left:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .fab svg{width:30px;height:30px}
@@ -119,10 +146,7 @@ footer{background:var(--g2);color:#cfe6da;text-align:center;padding:28px 20px;fo
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><span class="mk"><svg class="i"><use href="#dna"/></svg></span><span><b>أ. أمير شمران</b><small>مدرس مادة الأحياء</small></span></a>
-    <nav aria-label="أقسام الموقع">
-      <a href="#about">من أنا</a><a href="#stages">المراحل</a><a href="#services">الخدمات</a><a href="#book">الحجز</a>
-    </nav>
-    <a class="btn sm" href="#book">احجز مقعدك</a>
+    <a class="btn sm" href="#grades" style="margin-inline-start:auto">درجاتي</a>
   </div>
 </header>
 
@@ -132,106 +156,48 @@ footer{background:var(--g2);color:#cfe6da;text-align:center;padding:28px 20px;fo
       <div>
         <span class="tag">مادة الأحياء · المرحلة الإعدادية</span>
         <h1>الأستاذ <span>أمير شمران</span></h1>
-        <p>أشرح الأحياء خطوة بخطوة حتى تصبح المادة واضحة وممتعة، وأجهّزك للامتحان الوزاري بثقة.</p>
+        <p>تابع درجاتك في الاختبارات اليومية والاختبار النهائي أولاً بأول، برمزك السري الخاص.</p>
         <div class="row">
-          <a class="btn" href="#book"><svg class="i"><use href="#wa"/></svg> احجز عبر واتساب</a>
-          <a class="btn gh" href="#services">تعرّف على الخدمات</a>
+          <a class="btn" href="#grades">اعرض درجاتي</a>
+          <a class="btn gh wa-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg> تواصل مع الأستاذ</a>
         </div>
       </div>
       <figure class="portrait"><img src="photo.jpg" alt="الأستاذ أمير شمران" width="800" height="1200"><span class="badge"><svg class="i"><use href="#dna"/></svg> مدرس الأحياء</span></figure>
     </div>
   </div>
 
-  <section id="about">
-    <div class="wrap about">
-      <div>
-        <h2>من أنا</h2>
-        <p class="lead">أنا أمير شمران، مدرس مادة الأحياء. هدفي أن يفهم الطالب المادة فعلاً، لا أن يحفظها فقط.</p>
-        <ul class="pts">
-          <li><svg class="i"><use href="#check"/></svg>شرح مبسّط بالرسوم والمخططات لكل فصل.</li>
-          <li><svg class="i"><use href="#check"/></svg>حل أسئلة الوزاري للسنوات السابقة وتدريب على طريقة الإجابة.</li>
-          <li><svg class="i"><use href="#check"/></svg>متابعة مستمرة لمستوى الطالب واختبارات دورية.</li>
-          <li><svg class="i"><use href="#check"/></svg>ملازم ومراجعات مركّزة قبل الامتحانات.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="stages" class="alt">
-    <div class="wrap">
-      <h2>المراحل التي أدرّسها</h2>
-      <p class="lead">منهج وزارة التربية لمادة الأحياء.</p>
-      <div class="cards">
-        <div class="card stage"><span class="num">وزاري</span><h3>السادس الإعدادي</h3><p>شرح كامل للمنهج مع تركيز على أسئلة الوزاري وطريقة الإجابة النموذجية.</p></div>
-        <div class="card stage"><span class="num">العلمي</span><h3>الخامس العلمي</h3><p>بناء أساس قوي في المفاهيم استعداداً للسادس.</p></div>
-        <div class="card stage"><span class="num">العلمي</span><h3>الرابع العلمي</h3><p>بداية مريحة مع الأحياء: الخلية والأنسجة والمفاهيم الأساسية.</p></div>
-        <div class="card stage"><span class="num">وزاري</span><h3>الثالث المتوسط</h3><p>تهيئة شاملة للامتحان الوزاري للمرحلة المتوسطة.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <h2>الخدمات</h2>
-      <p class="lead">اختر الطريقة التي تناسبك.</p>
-      <div class="cards">
-        <div class="card"><div class="ic"><svg><use href="#users"/></svg></div><h3>دروس جماعية</h3><p>مجموعات صغيرة بأوقات ثابتة خلال السنة الدراسية.</p></div>
-        <div class="card"><div class="ic"><svg><use href="#target"/></svg></div><h3>دروس خصوصية</h3><p>درس فردي يركّز على نقاط ضعف الطالب بالضبط.</p></div>
-        <div class="card"><div class="ic"><svg><use href="#leaf"/></svg></div><h3>دورات مكثفة</h3><p>مراجعة شاملة للمنهج قبل الامتحانات الوزارية.</p></div>
-        <div class="card"><div class="ic"><svg><use href="#video"/></svg></div><h3>دروس أونلاين</h3><p>حصص مباشرة عن بُعد لطلاب جميع المحافظات.</p></div>
-        <div class="card"><div class="ic"><svg><use href="#book"/></svg></div><h3>ملازم ومراجعات</h3><p>ملخصات منظّمة وأسئلة وزارية مع الحلول.</p></div>
-        <div class="card"><div class="ic"><svg><use href="#cell"/></svg></div><h3>اختبارات دورية</h3><p>امتحانات قصيرة بعد كل فصل لقياس المستوى.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt">
-    <div class="wrap">
-      <h2>كيف تبدأ؟</h2>
-      <p class="lead">ثلاث خطوات بسيطة.</p>
-      <div class="steps">
-        <div><h3>املأ نموذج الحجز</h3><p>اكتب اسمك ومرحلتك ونوع الدرس.</p></div>
-        <div><h3>أرسل عبر واتساب</h3><p>تصلني رسالتك جاهزة بكل التفاصيل.</p></div>
-        <div><h3>نحدد الموعد</h3><p>أرد عليك بالأوقات المتاحة ونبدأ.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="book">
-    <div class="wrap book">
-      <form id="f">
-        <div><h2>احجز مقعدك</h2><p class="note">بعد الضغط على الزر ستُفتح محادثة واتساب برسالة جاهزة.</p></div>
-        <label>اسم الطالب<input name="name" required autocomplete="name" placeholder="الاسم الثلاثي"></label>
-        <label>المرحلة
-          <select name="stage" required>
-            <option>السادس الإعدادي</option><option>الخامس العلمي</option><option>الرابع العلمي</option><option>الثالث المتوسط</option>
-          </select>
-        </label>
-        <label>نوع الدرس
-          <select name="type">
-            <option>دروس جماعية</option><option>دروس خصوصية</option><option>دورة مكثفة</option><option>دروس أونلاين</option><option>ملازم ومراجعات</option>
-          </select>
-        </label>
-        <label>ملاحظات (اختياري)<textarea name="msg" placeholder="مثلاً: الأوقات المناسبة، أو فصل معيّن تحتاجه"></textarea></label>
-        <button class="btn" type="submit"><svg class="i"><use href="#wa"/></svg> إرسال عبر واتساب</button>
+  <section id="grades">
+    <div class="wrap gwrap">
+      <h2>درجاتي</h2>
+      <p class="lead">أدخل رمزك السري الذي أعطاك إياه الأستاذ لترى درجاتك في الاختبارات اليومية والاختبار النهائي.</p>
+      <form id="lookup" class="lk">
+        <label for="code" class="vh">الرمز السري</label>
+        <input id="code" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX" maxlength="9" required>
+        <button class="btn">عرض درجاتي</button>
       </form>
-      <div>
-        <h2>تواصل معي</h2>
-        <p class="lead">لأي سؤال عن المواعيد أو الأسعار.</p>
-        <div class="contact">
-          <a class="wa-link" href="#" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#wa"/></svg></span><span><b>واتساب</b><small dir="ltr" class="num-txt"></small></span></a>
-          <a class="tel-link" href="#"><span class="ic"><svg class="i"><use href="#phone"/></svg></span><span><b>اتصال مباشر</b><small dir="ltr" class="num-txt"></small></span></a>
-          <a href="#" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#tg"/></svg></span><span><b>قناة تيليجرام</b><small>ملخصات وأسئلة وزارية</small></span></a>
-          <a href="#" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#pin"/></svg></span><span><b>مكان الدروس</b><small>اكتب العنوان هنا</small></span></a>
+      <p id="msg" class="msg" role="status"></p>
+
+      <div id="result" class="hidden">
+        <div class="who">
+          <div><small>اسم الطالب</small><b id="rName"></b></div>
+          <div><small>الشعبة</small><b id="rGroup"></b></div>
         </div>
+        <div class="stats">
+          <div class="st"><small>معدل الاختبارات اليومية</small><b id="rAvg" class="ltr"></b><span id="rCnt"></span></div>
+          <div class="st"><small>درجة الاختبار النهائي</small><b id="rFinal" class="ltr"></b><span id="rFinalP"></span></div>
+        </div>
+        <h3>درجات الاختبار اليومي</h3>
+        <div id="rTests"></div>
+        <button class="btn gh" id="logout" type="button">خروج</button>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© <span id="y"></span> الأستاذ أمير شمران · مدرس مادة الأحياء</footer>
+<footer>© <span id="y"></span> الأستاذ أمير شمران · مدرس مادة الأحياء · <a href="admin.html">لوحة الأستاذ</a></footer>
 <a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg><use href="#wa"/></svg></a>
 
+<script src="gb.js"></script>
 <script>
 // ضع رقم واتساب الأستاذ هنا بالصيغة الدولية بدون + أو أصفار في البداية، مثال: 9647XXXXXXXXX
 const WA = "9647700000000";
@@ -239,16 +205,47 @@ document.querySelectorAll(".wa-link").forEach(a => a.href = "https://wa.me/" + W
 document.querySelectorAll(".tel-link").forEach(a => a.href = "tel:+" + WA);
 document.querySelectorAll(".num-txt").forEach(s => s.textContent = "+" + WA);
 document.getElementById("y").textContent = new Date().getFullYear();
-document.getElementById("f").addEventListener("submit", e => {
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+let FILE = null;
+async function loadFile() {
+  if (FILE) return FILE;
+  const r = await fetch("data/students.json?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("nofile");
+  return FILE = await r.json();
+}
+$("code").addEventListener("input", e => { const c = GB.normCode(e.target.value).slice(0, 8); e.target.value = c.length > 4 ? c.slice(0, 4) + "-" + c.slice(4) : c; });
+$("lookup").addEventListener("submit", async e => {
   e.preventDefault();
-  const d = new FormData(e.target);
-  let t = "مرحباً أستاذ أمير، أرغب بالحجز:\n" +
-    "الاسم: " + d.get("name") + "\n" +
-    "المرحلة: " + d.get("stage") + "\n" +
-    "نوع الدرس: " + d.get("type");
-  if (d.get("msg").trim()) t += "\nملاحظات: " + d.get("msg").trim();
-  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(t), "_blank");
+  const msg = $("msg"), code = GB.normCode($("code").value);
+  $("result").classList.add("hidden");
+  if (code.length !== 8) { msg.textContent = "الرمز يتكون من 8 حروف وأرقام."; return; }
+  msg.textContent = "جارِ البحث…";
+  try {
+    const st = await GB.findStudent(await loadFile(), code);
+    if (!st) { msg.textContent = "الرمز غير صحيح. تأكد منه أو راجع الأستاذ."; return; }
+    msg.textContent = ""; show(st);
+    try { sessionStorage.setItem("gb_code", code); } catch {}
+  } catch (x) { msg.textContent = x.message === "nofile" ? "لم تُنشر الدرجات بعد." : "تعذّر تحميل الدرجات، حاول مرة أخرى."; }
 });
+function show(st) {
+  const avg = GB.dailyAvg(st.tests), done = st.tests.filter(t => GB.num(t.score) !== null).length;
+  $("rName").textContent = st.name; $("rGroup").textContent = st.group;
+  $("rAvg").textContent = avg === null ? "—" : GB.r1(avg) + "%";
+  $("rCnt").textContent = `${done} من ${st.tests.length} اختبار`;
+  $("rFinal").textContent = st.final.score === null ? "—" : `${st.final.score} / ${st.final.max}`;
+  $("rFinalP").textContent = st.final.score === null ? "" : GB.r1(GB.pct(st.final.score, st.final.max)) + "%";
+  $("rTests").innerHTML = !st.tests.length ? `<p class="lead">لا توجد اختبارات يومية بعد.</p>` :
+    `<div class="tl">` + st.tests.map(t => {
+      const p = GB.pct(t.score, t.max);
+      return `<div class="ti"><div><b>${esc(t.title)}</b><small>${esc(t.date || "")}</small></div>
+        <div class="bar" aria-hidden="true"><i style="width:${p ?? 0}%" class="${p !== null && p < 50 ? "lo" : ""}"></i></div>
+        <span class="sc">${t.score === null ? "لم تُرصد" : `<bdi class="ltr">${t.score} / ${t.max}</bdi>`}</span></div>`;
+    }).join("") + `</div>`;
+  $("result").classList.remove("hidden");
+}
+$("logout").onclick = () => { $("result").classList.add("hidden"); $("code").value = ""; try { sessionStorage.removeItem("gb_code"); } catch {} };
+try { const c = sessionStorage.getItem("gb_code"); if (c) { $("code").value = GB.fmtCode(c); $("lookup").requestSubmit(); } } catch {}
 </script>
 </body>
 </html>
